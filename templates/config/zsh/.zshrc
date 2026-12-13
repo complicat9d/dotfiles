@@ -43,8 +43,16 @@ alias svn="svn --config-dir $XDG_CONFIG_HOME/subversion"
 # user scripts
 export PATH="$HOME/.local/bin:$PATH"
 
-# --- starship ---
-eval "$(starship init zsh)"
+# typewritten
+export TYPEWRITTEN_PROMPT_LAYOUT="pure"
+export TYPEWRITTEN_RELATIVE_PATH="adaptive"
+export TYPEWRITTEN_SYMBOL="❯"
+export TYPEWRITTEN_CURSOR="terminal"
+export TYPEWRITTEN_LEFT_PROMPT_PREFIX='%*'
+
+autoload -Uz promptinit
+promptinit
+prompt typewritten
 
 # --- ls alias ---
 alias ls='eza'
